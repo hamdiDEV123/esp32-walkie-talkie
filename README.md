@@ -84,7 +84,6 @@ void loop() {
 
 الفكرة والتصميم الأصلي المشار إليهما: **Electronoobs ESP32 Walkie Talkie**، مع إعادة تنظيم البرنامج وإضافة التشخيص وتعديل التحكم وقراءة MAC.
 
-- [فيديو المشروع الأصلي](https://youtu.be/bNel8NhyIq8)
 - [ESP32 I2S](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/i2s.html)
 - [ESP-NOW](https://docs.espressif.com/projects/esp-idf/en/v5.5.1/esp32/api-reference/network/esp_now.html)
 - [Adafruit SSD1306](https://github.com/adafruit/Adafruit_SSD1306)
