@@ -1,0 +1,13 @@
+.env
+.env.*
+*.key
+*.pem
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+build/
+.arduinoIDE/
+.DS_Store
+Thumbs.db
